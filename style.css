@@ -1,0 +1,21 @@
+body {
+background-color: blue;
+color: burlywood;
+padding: 10px;
+}
+
+#image {
+float: left;
+}
+
+#description {
+float: right;
+}
+
+#description {
+float: right;
+}
+
+#reviews {
+clear: both;
+}
